@@ -14,7 +14,7 @@ npm install p-throttle
 
 ## Browser
 
-This package works in the browser with modern browsers that support `WeakRef` and `FinalizationRegistry` (Chrome 84+, Firefox 79+, Safari 14.1+, Edge 84+).
+This package works in modern browsers that support `WeakRef` and `FinalizationRegistry` (Chrome 84+, Firefox 79+, Safari 14.1+, Edge 84+).
 
 ## Usage
 
